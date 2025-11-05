@@ -1,0 +1,9 @@
+2025-11-05 10:42:36,Temp: 26.74°C | Press: 945.18 hPa | Umid: 0.00%
+2025-11-05 10:42:36,Salvando (26.74, 945.18) amostras em log.txt...
+2025-11-05 10:42:36,Salvo com sucesso!
+2025-11-05 10:42:37,Temp: 26.74°C | Press: 945.14 hPa | Umid: 0.00%
+2025-11-05 10:42:37,Salvando (26.74, 945.14) amostras em log.txt...
+2025-11-05 10:42:37,Salvo com sucesso!
+2025-11-05 10:42:38,MicroPython v1.26.1 on 2025-09-11; Raspberry Pi Pico with RP2040
+2025-11-05 10:42:38,Type "help()" for more information.
+2025-11-05 10:42:39,>>>

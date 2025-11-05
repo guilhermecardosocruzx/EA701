@@ -1,0 +1,25 @@
+import serial
+from datetime import datetime
+
+# --- CONFIGURAÇÃO ---
+PORTA = "COM14"      # Troque para a porta da sua BitDogLab
+BAUDRATE = 9600   # Deve ser igual ao da placa
+ARQUIVO_LOG = "log.txt"
+
+# --- Abrir porta serial ---
+try:
+    ser = serial.Serial(PORTA, BAUDRATE, timeout=1)
+    print(f"Conectado à porta {PORTA}")
+except serial.SerialException:
+    print(f"Não foi possível abrir a porta {PORTA}")
+    exit()
+
+# --- Loop de captura ---
+with open(ARQUIVO_LOG, "a") as arquivo:
+    while True:
+        linha = ser.readline().decode('utf-8').strip()
+        if linha:
+            agora = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            # Grava timestamp + dados do sensor
+            arquivo.write(f"{agora},{linha}\n")
+            print(f"{agora} | {linha}")
