@@ -65,7 +65,7 @@ SDO / ADR	                       6	           GND (ou 3V3)                      
 - `test/teste.py` — código de teste com gráfico
 
 ## 6. Resultados e validação
-![Gráfico de Temperatura](EA701_2025S2_Sensores_BitDogLab/image.png)
+![Gráfico de Temperatura](image.png)
 
 
 ## 7. Licença
