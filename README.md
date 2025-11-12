@@ -2,7 +2,7 @@
 
 **Dupla:**Guilherme Cardoso Cruz (250959 / g2550959@dac.unicamp.br),Gabriel Barreira Cuba (206407 / g206407@dac.unicamp.br)  
 **Turma:** EA701A — 2025S2  
-**Repositório:** (URL deste repo)
+**Repositório:** (URL deste repo)](https://github.com/guilhermecardosocruzx/EA701/)
 
 ## 1. Descrição do sensor
 - Fabricante / modelo: Bosch Sensortec — BME280
